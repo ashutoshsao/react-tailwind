@@ -13,7 +13,7 @@ function App() {
 
   return (
     <>
-      <ProfileComponent cover="/cover.webp" avatar="/avatar.jpg" />
+      <ProfileComponent cover="/cover.webp" avatar="/avatar.jpg" name="Rita Correia" age={32} location="London" />
     </>
   )
 }

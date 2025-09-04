@@ -1,6 +1,9 @@
 export function ProfileComponent({
     cover,
-    avatar
+    avatar,
+    name,
+    age,
+    location,
 }) {
     return <div className="shadow-lg rounded-lg">
         <div className="relative w-full">
@@ -18,14 +21,14 @@ export function ProfileComponent({
         <div className="text-center mt-16">
             <div className="flex justify-center">
                 <div className="font-bold pr-1">
-                    Rita Correia
+                    {name}
                 </div>
                 <div className=" text-gray-400">
-                    32
+                    {age}
                 </div>
             </div>
             <div className=" text-gray-400 text-sm">
-                London
+                {location}
             </div>
         </div>
         {/* {divider} */}
